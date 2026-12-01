@@ -1,29 +1,29 @@
-# Project Engineering OS (PEOS)
+# PEOS — 项目工程操作系统
 
-Exploring project-native engineering systems in an era of increased software productivity.
+Project Engineering OS（PEOS）探索软件生产力大幅提升背景下的项目原生工程系统。
 
-## Motivation
+## 研究背景
 
-As software productivity increases substantially, the cost structure of software engineering changes. Practices established under previous cost constraints deserve re-examination.
+随着软件生产力提升，软件工程的成本结构可能发生变化。专属工程系统并非新的工程实践，但其建设与维护成本长期限制了应用范围。当定制成本充分下降时，即使项目自身价值不变，建设专属工程系统也可能具有经济合理性。
 
-PEOS explores software engineering itself as a subject of software development: building project-specific engineering systems and implementing established engineering processes as executable programs.
+## 核心思想
 
-## Core direction
+**将软件工程活动本身软件化。**
 
-- Engineering systems should be tailored to the needs of individual projects.
-- Established, programmable engineering processes should be controlled and executed by software, rather than delegated to agents.
-- PEOS is technology-neutral and is not defined by any particular productivity technology.
-
----
-
-## 中文
-
-PEOS（Project Engineering OS，项目工程操作系统）探索软件生产力大幅提升背景下的项目原生工程系统。
-
-随着软件生产力大幅提升，软件工程的成本结构发生变化，传统成本约束下形成的工程实践值得重新审视。
-
-PEOS 的核心思想是将软件工程活动本身软件化：为具体项目开发专属工程系统，将已明确且可程序化的工程流程固化为可执行程序。
-
-- 工程系统应适应具体项目的需要。
+- 工程系统应适应具体项目的需要，其建设范围取决于实际成本与收益。
 - 已明确且可程序化的工程流程应由程序控制和执行，而非交由代理控制。
+- 工程系统本身也是软件开发的对象，可以与业务系统共同开发和演化。
 - PEOS 保持技术中立，不绑定任何特定生产力技术。
+
+## 研究文档
+
+| 文档 | 内容 |
+| --- | --- |
+| [生产力与生产系统](文档/01-基础理论/生产力与生产系统.md) | 一般性生产系统理论、经济可行性、生产方式与演化 |
+| [PEOS理论基础](文档/02-PEOS理论/PEOS理论基础.md) | 一般性理论在软件工程领域的推导、支持案例与验证方向 |
+
+当前处于理论基础研究阶段。相关研究命题仍需通过工程实践验证。
+
+## 协作原则
+
+共识驱动、最小落盘、渐进演化。中文优先，必要时辅以专业英文术语。仅将已形成共识的内容入库，不预先建立尚无实际需求的结构。

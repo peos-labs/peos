@@ -1,6 +1,10 @@
 # PEOS核心规范（PEOS Core Specification）
 
-本文是 PEOS（Project Engineering OS，项目工程操作系统）的第一版核心规范，尚待实际工程验证。
+**规范版本：v0.1.0**
+
+**状态：实验性（Experimental），尚未稳定。**
+
+本文是 PEOS（Project Engineering OS，项目工程操作系统）的第一版核心规范，尚待实际工程验证。0.x 阶段不保证向后兼容；历史工程活动应依据当时采用的规范版本进行评价。
 
 ## 1. 目的与适用范围
 
